@@ -20,7 +20,7 @@ If you are running the tool for the first time, it will create a new manualbox a
 
 ![initial screen](https://github.com/kushaldas/manualbox/raw/master/static/starting.png)
 
-After typing in the mount path (must be an empty directory), you should type in the password, and then click on the **Mount** button.
+After selecting (or you can directly type) the mount path (must be an empty directory), you should type in the password, and then click on the **Mount** button.
 
 ![File system mounted](https://github.com/kushaldas/manualbox/raw/master/static/mounted.png)
 
