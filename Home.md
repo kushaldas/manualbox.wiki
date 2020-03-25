@@ -3,4 +3,37 @@ Welcome to the manualbox wiki!
 
 ## Usage guide
 
+To start the application from source:
+
+On Linux:
+
+```sh
+./devscripts/manualbox
+```
+
+On Mac:
+
+```
+poetry run ./devscripts/manualbox
+```
+
+If you are running the tool for the first time, it will create a new manualbox and mount it in `~/secured` directory, it will also give the you the password, please store it somewhere securely, as you will need it to mount the filesystem from the next time.
+
+![initial screen](https://github.com/kushaldas/manualbox/raw/master/static/starting.png)
+
+After typing in the mount path (must be an empty directory), you should type in the password, and then click on the **Mount** button.
+
+![File system mounted](https://github.com/kushaldas/manualbox/raw/master/static/mounted.png)
+
+Now, if you try to access any file, the tool will show a system notification, and you can either **Allow** or **Deny** via the following dialog.
+
+![Allow or deny access](https://github.com/kushaldas/manualbox/raw/master/static/allow_deny.png)
+
+Every time you allow a file access, you will also see the notification message via the system tray icon.
+
+![Accessing file msg](https://github.com/kushaldas/manualbox/raw/master/static/accessing_msg.png)
+
+To exit the application, first click on the **Unmount**, and right click on the systray icon, and click on the **Exit**.
+
+![How to exit from the application](https://github.com/kushaldas/manualbox/raw/master/static/exit.png)
 
