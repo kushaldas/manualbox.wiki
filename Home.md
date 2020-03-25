@@ -1,6 +1,5 @@
 Welcome to the manualbox wiki!
 
-
 ## Usage guide
 
 To start the application from source:
@@ -37,3 +36,6 @@ To exit the application, first click on the **Unmount**, and right click on the 
 
 ![How to exit from the application](https://github.com/kushaldas/manualbox/raw/master/static/exit.png)
 
+## Notes to remember
+
+While the filesystem is mounted, the data is on the RAM. Means you should not put big files into this tool (mounted filesystem). Try to keep secrets, password files, or configuration files with plaintext passwords into this tool.
