@@ -21,9 +21,7 @@ On Linux:
 
 On Mac:
 
-```
-poetry run ./devscripts/manualbox
-```
+Click on the App icon like any other application.
 
 If you are running the tool for the first time, it will create a new manualbox and mount it in `~/secured` directory, it will also give the you the password, please store it somewhere securely, as you will need it to mount the filesystem from the next time.
 
