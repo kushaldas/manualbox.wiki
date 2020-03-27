@@ -8,6 +8,28 @@ First install latest [osxfuse](https://osxfuse.github.io/) following their guide
 
 Then download, and install the app from the DMG file.
 
+## Installation guide on Linux
+
+For now, please use from the source (we will be building and providing packages soon).
+
+```
+git clone https://github.com/kushaldas/manualbox.git
+git checkout v0.1.0
+```
+
+On Fedora
+
+```
+sudo dnf install python3-cryptography python3-qt5 python3-fusepy -y
+```
+
+
+On Debian
+
+```
+sudo apt install python3-cryptography python3-pyqt5 python3-fusepy
+```
+
 
 ## Usage guide
 
