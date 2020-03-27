@@ -83,6 +83,10 @@ While the filesystem is mounted, the data is on the RAM. Means you should not pu
 
 Note: remember to keep backups of any files used using this tool. As this is still beta software.
 
+**Note**: If you open the mounted directory path from a GUI file browser, you will get too many notifications,
+as these browsers will open the file many times separately. Better to have you GUI application/command line tool
+to use those files as required.
+
 ### Thunderbird
 
 You can store your thuderbird profile into this tool. That way, thunderbird will ask for access when you start the application.
