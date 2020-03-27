@@ -2,7 +2,7 @@ Welcome to the manualbox wiki!
 
 ## Installation guide on Mac
 
-First install latest osxfuse following their guidelines. Remember to install the Macfuse Compatibility layer too.
+First install latest [osxfuse](https://osxfuse.github.io/) following their guidelines. Remember to install the Macfuse Compatibility layer too.
 
 ![Install osxfuse](https://github.com/kushaldas/manualbox/raw/master/static/install_osxfuse.png)
 
