@@ -24,7 +24,7 @@ For now, please use from the source (we will be building and providing packages 
 
 ```
 git clone https://github.com/kushaldas/manualbox.git
-git checkout v0.1.0
+cd manualbox
 ```
 
 On Fedora
