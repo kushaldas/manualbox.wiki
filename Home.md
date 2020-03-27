@@ -46,3 +46,25 @@ To exit the application, first click on the **Unmount**, and right click on the 
 ## Notes to remember
 
 While the filesystem is mounted, the data is on the RAM. Means you should not put big files into this tool (mounted filesystem). Try to keep secrets, password files, or configuration files with plaintext passwords into this tool.
+
+## Usage examples
+
+Note: remember to keep backups of any files used using this tool. As this is still beta software.
+
+### Thunderbird
+
+You can store your thuderbird profile into this tool. That way, thunderbird will ask for access when you start the application.
+
+```
+ls -l ~/.thunderbird/
+# now find your right profile (most people have only one)
+mv ~/.thunderbird/xxxxxx.default/logins.json ~/secured/
+ln -s ~/secured/logins.json ~/.thunderbird/xxxxxx.default/logins.json
+```
+
+### SSH private key
+
+```
+mv ~/.ssh/id_rsa ~/secured/
+ln -s ~/secured/id_rsa ~/.ssh/id_rsa
+```
