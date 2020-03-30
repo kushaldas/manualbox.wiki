@@ -6,7 +6,7 @@ First install latest [osxfuse](https://osxfuse.github.io/) following their guide
 
 ![Install osxfuse](https://github.com/kushaldas/manualbox/raw/master/static/install_osxfuse.png)
 
-Then download, and install the app from the [DMG](https://kushaldas.in/ManualBox.dmg) file. You can also verify the [gpg signature](https://kushaldas.in/ManualBox.dmg.asc) made by Kushal's [GPG key](https://keybase.io/kushaldas/pgp_keys.asc?fingerprint=a85ff376759c994a8a1168d8d8219c8c43f6c5e1).
+Then download, and install the app from the [DMG](https://kushaldas.in/ManualBox.dmg) file. 
 
 You can verify the shasum in Mac using the following command in the terminal.
 
@@ -16,6 +16,7 @@ shasum -a 256 ManualBox.dmg
 
 Below is a list of all release files and their sha256sums and signatures.
 
+- ab5750846795c5aca06752125799c84cf9675610beda788f9bc7405c4570c3d6  v0.2.0 (not tested yet)
 - 458c1aa5177c75592a7c89fe6345077b3fe41a5701f90444cd2d4898bc2ac04e  v0.1.0 [signature](https://kushaldas.in/ManualBox.dmg.asc)
 
 ## Installation guide on Linux
