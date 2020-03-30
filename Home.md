@@ -30,14 +30,14 @@ cd manualbox
 On Fedora
 
 ```
-sudo dnf install python3-cryptography python3-qt5 python3-fusepy -y
+sudo dnf install python3-cryptography python3-qt5 python3-fusepy python3-psutil -y
 ```
 
 
 On Debian
 
 ```
-sudo apt install python3-cryptography python3-pyqt5 python3-fusepy
+sudo apt install python3-cryptography python3-pyqt5 python3-fusepy python3-psutil
 ```
 
 
