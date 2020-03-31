@@ -105,3 +105,7 @@ ln -s ~/secured/logins.json ~/.thunderbird/xxxxxx.default/logins.json
 mv ~/.ssh/id_rsa ~/secured/
 ln -s ~/secured/id_rsa ~/.ssh/id_rsa
 ```
+
+## Known issues
+
+- If you try open multiple instance of the application and then try to mount or unmount, it will cause wrong data inside of ~/.manualbox, also if you are trying to mount on the same path, the application will throw an error.
