@@ -73,7 +73,7 @@ Every time you allow a file access, you will also see the notification message v
 
 ![Accessing file msg](https://github.com/kushaldas/manualbox/raw/master/static/accessing_msg.png)
 
-To exit the application, first click on the **Unmount**, and right click on the systray icon, and click on the **Exit**.
+To exit the application, first click on the **Unmount**, and right click on the systray icon, and click on the **Exit** or close via window close button.
 
 ![How to exit from the application](https://github.com/kushaldas/manualbox/raw/master/static/exit.png)
 
