@@ -80,7 +80,7 @@ To exit the application, first click on the **Unmount**, and right click on the 
 
 While the filesystem is mounted, the data is on the RAM. Means you should not put big files into this tool (mounted filesystem). Try to keep secrets, password files, or configuration files with plaintext passwords into this tool.
 
-## Usage examples
+## Usage examples (think about your important dotfiles with passwords/tokens)
 
 Note: remember to keep backups of any files used using this tool. As this is still beta software.
 
