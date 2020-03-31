@@ -32,14 +32,14 @@ cd manualbox
 On Fedora
 
 ```
-sudo dnf install python3-cryptography python3-qt5 python3-fusepy python3-psutil -y
+sudo dnf install python3-cryptography python3-qt5 python3-fusepy python3-psutil fuse -y
 ```
 
 
 On Debian
 
 ```
-sudo apt install python3-cryptography python3-pyqt5 python3-fusepy python3-psutil
+sudo apt install python3-cryptography python3-pyqt5 python3-fusepy python3-psutil fuse
 ```
 
 Also remember to check your `/etc/fuse.conf` to make sure that your normal user can mount/unmount FUSE filesystems, the following entry should be there (specially on Debian).
