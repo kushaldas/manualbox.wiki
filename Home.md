@@ -16,6 +16,7 @@ shasum -a 256 ManualBox.dmg
 
 Below is a list of all release files and their sha256sums and signatures.
 
+- 635d0a46f22b12846170b1827fcf90ba47b9bcf132179069887d394a96235c4e  v0.2.1
 - ab5750846795c5aca06752125799c84cf9675610beda788f9bc7405c4570c3d6  v0.2.0 
 - 458c1aa5177c75592a7c89fe6345077b3fe41a5701f90444cd2d4898bc2ac04e  v0.1.0 
 
