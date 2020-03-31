@@ -42,6 +42,13 @@ On Debian
 sudo apt install python3-cryptography python3-pyqt5 python3-fusepy python3-psutil
 ```
 
+Also remember to check your `/etc/fuse.conf` to make sure that your normal user can mount/unmount FUSE filesystems, the following entry should be there (specially on Debian).
+
+```
+# Allow non-root users to specify the allow_other or allow_root mount options.
+user_allow_other
+```
+
 
 ## Usage guide
 
