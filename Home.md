@@ -14,7 +14,7 @@ You can verify the shasum in Mac using the following command in the terminal.
 shasum -a 256 ManualBox.dmg
 ```
 
-Below is a list of all release files and their sha256sums and signatures.
+Below is a list of all release files and their sha256sums.
 
 - 635d0a46f22b12846170b1827fcf90ba47b9bcf132179069887d394a96235c4e  v0.2.1
 - ab5750846795c5aca06752125799c84cf9675610beda788f9bc7405c4570c3d6  v0.2.0 
