@@ -16,8 +16,8 @@ shasum -a 256 ManualBox.dmg
 
 Below is a list of all release files and their sha256sums and signatures.
 
-- ab5750846795c5aca06752125799c84cf9675610beda788f9bc7405c4570c3d6  v0.2.0 (not tested yet)
-- 458c1aa5177c75592a7c89fe6345077b3fe41a5701f90444cd2d4898bc2ac04e  v0.1.0 [signature](https://kushaldas.in/ManualBox.dmg.asc)
+- ab5750846795c5aca06752125799c84cf9675610beda788f9bc7405c4570c3d6  v0.2.0 
+- 458c1aa5177c75592a7c89fe6345077b3fe41a5701f90444cd2d4898bc2ac04e  v0.1.0 
 
 ## Installation guide on Linux
 
